@@ -1,13 +1,19 @@
 {
   "compilerOptions": {
     "module": "commonjs",
-    "target": "es2018",
+    "target": "es2019",
+    "rootDir": "src",
     "declarationDir": "declaration",
     "declaration": true,
     "outDir": "dist",
     "skipLibCheck": true,
+    "strict": false,
+    "types": [
+      "forge-viewer",
+      "node"
+    ],
     "lib": [
-      "es2015",
+      "es2019",
       "dom"
     ]
   },
