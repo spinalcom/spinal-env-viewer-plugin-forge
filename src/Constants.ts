@@ -31,7 +31,7 @@ import {
   EQUIPMENT_TYPE,
   EQUIPMENT_RELATION,
   REFERENCE_RELATION
-} from 'spinal-env-viewer-context-geographic-service/build/constants.js'
+} from 'spinal-env-viewer-context-geographic-service'
 
 export const SCENE_RELATION_NAME: string = 'hasScene';
 export const SCENE_TYPE: string = "scene";
